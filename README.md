@@ -25,7 +25,7 @@
 
 ## About me
 
-I am **Shahd Aboelmakarm**, a Computer Engineering student at the **Arab Academy for Science and Technology**.
+I am **Shahd Aboelmakarm**, a Computer Engineering graduate (2026) from the **Arab Academy for Science and Technology**.
 
 I enjoy working at the intersection of **data engineering, analytics, databases, software quality, and networking**. My projects focus on turning ideas into practical, documented, and reproducible systems.
 
@@ -36,7 +36,7 @@ Learn deeply. Build clearly. Test what matters. Document the result.
 ## Current focus
 
 ```yaml
-role: computer engineering student
+role: computer engineering graduate (2026)
 focus:
   - data engineering
   - analytics and reporting
@@ -67,6 +67,9 @@ location: Egypt
 
 | Project | What it demonstrates |
 | --- | --- |
+| [Supply Chain KPI Dashboard](https://github.com/shahdAboelmakarm22/Supply-Chain-KPI-Dashboard) | Power BI dashboard on 180,519 order lines with a star-schema model and DAX measures: 54.8% of deliveries arrive late. |
+| [Retail Sales Dashboard](https://github.com/shahdAboelmakarm22/Retail-Sales-Dashboard) | Excel dashboard with Pivot Tables, slicers, SUMIFS and INDEX/MATCH: discounts over 20% caused $135K in losses. |
+| [Customer Churn Analysis](https://github.com/shahdAboelmakarm22/Customer-Churn-Analysis) | Python EDA with Pandas, NumPy and Matplotlib on 7,043 customers: 26.5% churn and the segments driving it. |
 | [DataOps Mini Project](https://github.com/shahdAboelmakarm22/dataops-mini-project) | A validated transaction pipeline with Python, pytest, Docker, GitHub Actions, and Terraform. |
 | [E-commerce Analytics](https://github.com/shahdAboelmakarm22/dbt-ecommerce-snowflake) | dbt staging and marts models on Snowflake with incremental facts, snapshots, macros, and tests. |
 | [Orders Analytics](https://github.com/shahdAboelmakarm22/dbt-orders-airflow) | A dbt and Airflow workflow covering seeds, transformations, marts, and scheduled tests. |
